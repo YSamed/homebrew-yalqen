@@ -1,8 +1,8 @@
 cask "yalqen" do
   arch arm: "arm64"
 
-  version "0.5.21"
-  sha256 "03c990e81b77fb4a7e268ae650ad22f8459ae39dcbb48ee2297f871c5957b775"
+  version "0.5.22"
+  sha256 "fc2c942f2d0f38c172bde8ce546f51bcb0b67a90b0744c6658853afc6870fa38"
 
   url "https://github.com/YSamed/yalqen/releases/download/v#{version}/Yalqen-#{version}-#{arch}.dmg"
   name "Yalqen"
